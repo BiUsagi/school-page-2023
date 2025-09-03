@@ -1,0 +1,56 @@
+body{
+    position: relative;
+    padding: 0px;
+    margin: 0px;
+    background-color: white;
+}
+.thpt{
+    /* position: absolute; */
+    max-width: 100%;
+    margin: 0 auto;
+}
+.thpt header{
+    position: relative;
+    background: url(../Images/THPT-Nghi-Loc-3_3c0515ae77.gif);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    height: 0px;
+    padding-bottom: 15%;
+    box-shadow: 0 0 5px gray;
+
+}
+.tim{
+    position: absolute;
+    background-color: #529cf032;
+    width: 100%;
+    height: 35px;
+    top: 268px;
+}
+.tim input{
+    position: absolute;
+    width: 400px;
+    height: 20px;
+    bottom: 6px;
+    right: 50px;
+    border-radius: 3px;
+    border: 1px solid black;
+}
+.tim .button{
+    position: absolute;
+    bottom: 6px;
+    width: 24px;
+    height: 24px;
+    right: 20px;
+    border-radius: 3px;
+    border: 1px solid black;
+}
+.tim button:hover{
+    background-color: #55A2FB;
+}
+marquee{
+    position: absolute;
+    top: 279px;
+    width: 1050px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-variant: small-caps;
+}

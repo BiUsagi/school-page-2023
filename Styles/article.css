@@ -1,0 +1,13 @@
+article{
+    /* background-color: red; */
+    width: 70%;
+    height: 100px;
+    /* background-color: rebeccapurple; */
+}
+iframe[name=page]{
+    margin-top: 35px;
+    margin-left: 1%;
+    width: 99%;
+    height: 2150px;
+    /* background-color: rebeccapurple; */
+}

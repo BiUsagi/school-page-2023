@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                font-family: 'Noto Sans JP', sans-serif;
+            }
+            h1, label{
+                color: DodgerBlue;
+            }
+            input[type=text], input[type=password] {
+                width: 100%;
+                padding: 15px;
+                margin: 5px 0 22px 0;
+                display: inline-block;
+                border: none;
+                resize: vertical;
+                padding:15px;
+                border-radius:15px;
+                border:0;
+                box-shadow:4px 4px 10px rgba(0,0,0,0.2);
+            }
+            input[type=text]:focus, input[type=password]:focus{
+                outline: none;
+            }
+            hr {
+                border: 1px solid #f1f1f1;
+                margin-bottom: 25px;
+            }
+            button {
+                background-color: #4CAF50;
+                color: white;
+                padding: 14px 20px;
+                margin: 8px 0;
+                border: none;
+                cursor: pointer;
+                width: 100%;
+                opacity: 0.9;
+            }
+            button:hover {
+                opacity:1;
+            }
+            .signupbtn {
+                float: left;
+                width: 1010px;
+                border-radius:15px;
+                border:0;
+                box-shadow:4px 4px 10px rgba(0,0,0,0.2);
+            }
+            .container {
+                padding: 16px;
+                width: 980px;
+            }
+            .clearfix::after {
+                content: "";
+                clear: both;
+                display: table;
+            }
+            p{
+                text-align: center;
+                color: dodgerblue;
+            }
+            a{
+                text-decoration: none;
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+    <form action="" >
+        <div class="container">
+            <h1>Đăng Nhập</h1>
+            <hr>
+            <label for="ten"><b>Tên Tài Khoản</b></label>
+                <input type="text" placeholder="Nhập họ và tên" name="ten" required>
+            <label for="matkhau"><b>Mật Khẩu</b></label>
+                <input type="password" placeholder="Nhập Mật Khẩu" name="matkhau" required>
+                <input type="checkbox" checked="checked" name="ghinho" style="margin-bottom:15px"> Nhớ Đăng Nhập
+            </label>
+            <div class="clearfix">
+                <button type="submit" class="signupbtn">Đăng Nhập</button>
+            </div>
+        </div>
+        <hr>
+        <p>Nếu bạn chưa có tài khoản, hãy chọn <a href="./dangky.html">Đăng ký.</a></p>
+ </form>
+    
+    </body>
+</html>

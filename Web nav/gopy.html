@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            h1{
+                margin-bottom: -5px;
+            }
+            fieldset{
+                height: 390px;
+                border-radius: 10px;
+                background-color: white;
+                margin: 15px;
+                border: 3px solid #0963CC;
+            }
+
+            fieldset legend{
+                font-variant: small-caps;
+                font-weight: bold;
+                font-family: Arial, Helvetica, sans-serif;
+                color: white;
+                background-color: #0963CC;
+                width: 200px;
+                padding: 2px 7px 2px 7px;
+                border-bottom-right-radius: 100%;
+                border-top-left-radius: 20px;
+                border-bottom-left-radius: 10px;
+                height: 25px;
+                padding-top: 10px;
+            }
+            .fm-gp{
+                margin: 10px 0;
+            }
+            .fm-gp label{
+                font-weight: bold;
+                font-variant: small-caps;
+            }
+            .fm-bn{
+                padding: 8px 30px;
+                /* outline: none; */
+                border: none;
+                border-radius: 20px;
+                font-weight: bold;
+                background-color: white;
+                color: red;
+                box-shadow: inset 0 0 20px #0963CC;
+            }
+            .fm-bn:hover{
+                color: #0963CC;
+                box-shadow: inset 0 0 20px red;
+            }
+            .fm-cl{
+                width: 98%;
+                padding: 5px;
+                outline: none;
+                border-radius: 3px;
+                border: 2px solid #0963CC;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <script async defer crossorigin="anonymous" src="https://connect.facebook.net/vi_VN/sdk.js#xfbml=1&version=v16.0" nonce="3CgCvBsP"></script>
+        <h1>Góc góp ý</h1>
+        <p>Các ý kiến đóng góp về nội dung và hình thức cho website vui lòng diền vào form hoặc góp ý trực tiếp vào phần bình luận bên dưới</p>
+        <hr>
+        <form action="xu-ly.php" Method=”post” Enctype=”multipart/form-data”>
+            <fieldset>
+                <legend>Form</legend>
+                <div class="fm-gp">
+                    <label>Họ và tên: <br>
+                        <input type="text" class="fm-cl" placeholder="Không bắt buộc là tên thật...">
+                    </label><br>
+                </div>
+                <div class="fm-gp">
+                    <label>Email: <br>
+                        <input type="email" class="fm-cl" placeholder="Chúng tôi sẽ phản hồi lại cho bạn qua địa chỉ này...">
+                    </label><br>
+                </div>
+                <div class="fm-gp">
+                    <label>Nội dung: <br>
+                        <textarea name="note" class="fm-cl" cols="30" rows="10" placeholder="Nhập nội dung góp ý của bạn ở đây..."></textarea>
+                    </label><br>
+                </div>
+                <div class="fm-gp">
+                    <button type="submit" class="fm-bn">Gửi</button>
+                    <button type="reset" class="fm-bn">Nhập lại</button>
+                </div>
+            </fieldset>
+        </form>
+        <div class="fb-comments" data-href="http://127.0.0.1:5500/Assignment/Web%20nav/gopy.html" 
+        data-width="100%" data-numposts="20"></div>
+    </body>
+</html>

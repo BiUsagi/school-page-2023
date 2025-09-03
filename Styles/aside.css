@@ -1,0 +1,167 @@
+aside{
+    margin-top: -70px;
+    min-height: 1000px;
+    background-color: white;
+    width: 30%;
+    float: right;
+
+}
+fieldset{
+    height: 300px;
+    border-radius: 10px;
+    background-color: white;
+    margin: 15px;
+    border: 3px solid #0963CC;
+    width: 400px;
+}
+fieldset div img{
+    width: 50px;
+    float: left;
+    padding-top: 10px;
+    margin-right: 10px;
+}
+fieldset div{
+    background-color: #488ad52b;
+    border-radius: 15px;
+    line-height: 5px;
+    padding: 1px 10px 20px 10px;
+    margin-top: 15px;
+}
+fieldset a{
+    text-decoration: none;
+}
+fieldset a:hover{
+    color: orangered;
+}
+fieldset legend{
+    font-variant: small-caps;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: #0963CC;
+    padding: 2px 7px 2px 7px;
+    border-radius: 5px;
+}
+.fb-page{
+    padding: 20px 25px 20px 25px;
+    margin-top: 0px;
+    /* background-color: white; */
+}
+.three{
+    height: 195px;
+    border-radius: 10px;
+    background-color: white;
+    margin: 15px;
+    border: 3px solid #0963CC;
+}
+.vd-gt{
+    height: 200px;
+    width: 360px;
+    padding: 10px 10px 0 10px;
+    
+}
+.four{
+    height: 270px;
+    min-width: none;
+}
+.mis{
+    height: 250px;
+    min-width: 200px;
+}
+audio{
+    /* max-width: 370px; */
+    /* min-width: 200px; */
+    width: 370px;
+}
+.mis>div{
+    padding: 4px;
+    margin: 0 0 10px 0;
+    padding-left: 10px;
+}
+.mis h4{
+    color: rgb(86, 26, 142);
+    padding-left: 20px;
+}
+
+
+
+.lich ul{
+    list-style-type: none;
+}
+.lich{
+    font-family: Verdana,sans-serif;
+    /* float: right; */
+    margin: 5px 0px 10px 15px;
+    /* background-color: rebeccapurple; */
+}
+   
+.month{
+    padding: 40px 30px;
+    /* width: 367px; */
+    /* min-width: none; */
+    background: #096AD9 ;
+    margin: 10px 15px 0 0px;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+}
+   
+.month ul {
+    margin: 0;
+    padding: 0;
+}
+   
+.month ul li {
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+   
+.month .prev {
+    float: left;
+    padding-top: 10px;
+}
+   
+.month .next {
+    float: right;
+    padding-top: 10px;
+}
+   
+.weekdays{
+    margin: 0 15px 0 0px;
+    padding: 10px 0;
+    border: 3px solid #096AD9;
+    border-bottom: 3px solid white;
+}
+   
+.weekdays li {
+    display: inline-block;
+    width: 12%;
+    color: #666;
+    text-align: center;
+}
+ 
+.days{
+    margin: auto;
+    padding:  10px 0;
+    margin: 0 15px 0 0px;
+    border: 3px solid #096AD9;
+    border-top: 2px solid #096AD9;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+   
+.days li {
+    list-style-type: none;
+    display: inline-block;
+    width: 12%;
+    text-align: center;
+    margin-bottom: 5px;
+    font-size:12px;
+    color: #777;
+}
+   
+.days li .active {
+    padding: 5px;
+    background: #096AD9;
+    color: white !important
+}

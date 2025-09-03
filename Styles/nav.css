@@ -1,0 +1,95 @@
+nav{
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.menu>ul>li{
+    display: inline-block;
+    position: relative;
+    
+}
+
+.menu>ul>li>a{
+    display: block;
+    text-decoration: none;
+    font-variant: small-caps;
+    padding-left: 40px;
+    padding-right: 40px;
+    font-size: 15px;
+    font-family: Arial;
+    line-height: 40px;
+    margin-right: -3px;
+    margin-left: -3px;
+    color: white;
+    background-image: url(../Images/menu_li_color_xanhlam.png);
+    background-repeat: no-repeat;
+    background-position: 0;
+    font-weight: bold;
+    width: 93px;
+    text-align: center;
+}
+.menu>ul{
+    background-color: #0963cc;
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+    
+  
+}
+.menu>ul>li>a:hover{
+    color: gray;
+    background-color: lightblue;
+    width: 93px;
+}
+.menu>ul>li>a>img{
+    height: 15px;
+    padding-top: 20px;
+    margin-top: -10px;
+}
+.menu ul ul{
+    position: absolute;
+    display: none;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    border-radius: 3px;
+    width: 170px;
+    background-color: white;
+    box-shadow: 0 0 1px gray;
+    text-align: left;
+}
+.menu>ul>li:hover>ul{
+    display: block;
+}
+.menu ul ul a:hover{
+    color: orangered;
+    background-color: lightblue;
+}
+.menu ul ul a{
+    display: block;
+    line-height: 30px;
+    text-decoration: none;
+    color: gray;
+    border-left: 3px solid #0963cc;
+    padding-left: 10px;
+    margin-left: -3px;
+}
+.menu>ul>li:hover>a{
+    background-color: lightblue;
+    color: gray;
+}
+.menu ul ul ul{
+    position: absolute;
+    right: 170px;
+    top: 0;
+    display: none;
+    border-right:3px solid #0963cc;
+}
+.menu>ul>li:hover>ul>li:hover>ul{
+    display: block;
+}
+.menu>ul>li:hover>ul>li:hover>a{
+    background-color: lightblue ;
+}
